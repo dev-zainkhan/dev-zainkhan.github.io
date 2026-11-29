@@ -7,7 +7,8 @@ AI and cloud engineering student (BS Artificial Intelligence, BIIT Rawalpindi). 
 ## What's inside
 
 - `index.html`: the whole site in one file (HTML, CSS and JavaScript, no build step)
-- Animated hero diagram showing the path from dataset to deployment
+- Arched photo hero and an animated diagram showing the path from dataset to deployment
+- Photos in `img/` (resized, no location data); `img/og.jpg` is the link-preview image for LinkedIn and other sites
 - Project cards with filters (Cloud, AI, Apps, Hardware), each linking to its GitHub repository
 
 ## Edit it
