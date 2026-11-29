@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zain Ul Abideen</title>
+<meta name="description" content="Zain Ul Abideen: AI and cloud engineering student. AWS, Alibaba Cloud and Azure projects, from dataset to deployment.">
+<meta property="og:title" content="Zain Ul Abideen | AI & Cloud Engineering">
+<meta property="og:description" content="From dataset to deployment: cloud infrastructure, AI and full-stack projects.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff4a1c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='900' font-size='28' text-anchor='middle' fill='%230d0d0d'%3EZA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a personal site recruiters judge in a second, confident and exact
+   IDEA   a cloud deployment diagram: work travels from dataset to users along one route
+   PICTURE animated pipeline across the hero, packets lighting each station they pass
+   COLOUR white / night #120d0b, ink black, vermilion #ff4a1c as the full-bleed hero field
+   TYPE   Sofia Sans Condensed 800 for the name and titles, Instrument Sans for text
+   LAYOUT laptop: name and intro on top, pipeline full width beneath; phone: stacked, pipeline vertical */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#0d0d0d,#f5eee8);--mute:light-dark(#5b544f,#b8ada5);--line:light-dark(#e8e2dd,#2e2420);--card:light-dark(#ffffff,#1a1310);--soft:light-dark(#fff2ec,#231510);--v:#ff4a1c;--k:#0d0d0d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:26px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--v) 92%,transparent);backdrop-filter:blur(8px);color:var(--k);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mark{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
+.mark b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--k);color:var(--v);font:800 16px "Sofia Sans Condensed",sans-serif}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+nav ul a:hover,nav ul a:focus-visible{background:var(--k);color:var(--v);outline:none}
+.hero{background:var(--v);color:var(--k);position:relative;isolation:isolate;padding-top:clamp(28px,4vw,56px)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(64px,11vw,156px);line-height:.9}
+.hero h1 span{display:block}
+.intro{display:grid;gap:18px;padding-bottom:8px}
+.intro p{font-size:18px;max-width:34em}
+.status{display:inline-flex;align-items:center;gap:10px;justify-self:start;background:var(--k);color:#fff;border-radius:999px;padding:8px 16px 8px 12px;font-weight:600;font-size:15px}
+.status i{width:10px;height:10px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 #3ddc84;animation:ping 2s infinite}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;border:2px solid var(--k);font-weight:700;text-decoration:none;background:transparent;color:inherit;font-size:15px;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--k);color:var(--v)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.btn svg{width:18px;height:18px}
+.fig{position:relative;height:150px;margin-top:clamp(24px,4vw,48px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font:600 15px "Instrument Sans",sans-serif;fill:var(--k);paint-order:stroke;stroke:var(--v);stroke-width:4px}
+.fig text.s{font-weight:400;font-size:13px}
+.tile rect{fill:#fff;stroke:var(--k);stroke-width:2.5;transition:fill .25s}
+.tile g{stroke:var(--k);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.tile.on rect{fill:var(--k)}
+.tile.on g{stroke:var(--v)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2px;margin-top:clamp(28px,4vw,48px);border-top:2px solid var(--k)}
+.facts div{padding:14px 0 4px}
+.facts b{display:block;font:800 30px "Sofia Sans Condensed",sans-serif}
+.facts span{font-size:15px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head p{color:var(--mute);max-width:36em}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:12px;padding:22px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--v)}
+.card .meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}
+.card .cat{color:var(--v);font-weight:700}
+.card p{color:var(--mute)}
+.card ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--soft);white-space:nowrap}
+.card a.code{font-weight:700;text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:32px}
+.card a.code:hover{color:var(--v)}
+.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center}
+.arch{display:grid;gap:10px;padding:18px;border-radius:14px;background:var(--soft)}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.node{padding:8px 12px;border-radius:10px;background:var(--card);border:1.5px solid var(--ink);font-weight:600;font-size:14px}
+.node.v{background:var(--v);color:var(--k);border-color:var(--v)}
+.arr{color:var(--v);font-weight:800}
+.zone{border:1.5px dashed var(--mute);border-radius:12px;padding:12px;display:grid;gap:8px}
+.zone small{color:var(--mute);font-size:13px}
+.empty{color:var(--mute);padding:24px 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.tl{display:grid;gap:22px;border-left:2px solid var(--v);padding-left:22px}
+.tl div{position:relative}
+.tl div::before{content:"";position:absolute;left:-30px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--v)}
+.tl time{font-size:14px;color:var(--mute);font-weight:600}
+.tl h3{font-size:24px;margin:2px 0 4px}
+.tl ul{margin:6px 0 0;padding-left:18px;color:var(--mute)}
+.certs{display:grid;gap:0;border-top:1.5px solid var(--line)}
+.certs div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1.5px solid var(--line)}
+.certs b{font-weight:700}
+.certs span{color:var(--mute);font-size:15px}
+.certs em{font-style:normal;font-size:13px;font-weight:700;color:var(--v);white-space:nowrap}
+.skills{display:grid;gap:0;border-top:1.5px solid var(--line)}
+.skills>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1.5px solid var(--line);align-items:start}
+.skills h3{font-size:24px}
+.alt{background:var(--soft)}
+.contact{background:var(--k);color:#fff}
+.contact h2{font-size:clamp(40px,7vw,88px);max-width:12em}
+.contact .btn{border-color:#fff}
+.contact .btn.solid{background:var(--v);border-color:var(--v);color:var(--k)}
+.contact .btn:focus-visible{outline-color:var(--v)}
+.mail{font-size:clamp(20px,3vw,30px);font-weight:700;overflow-wrap:anywhere;margin:22px 0}
+.contact .wrap{display:grid;gap:8px}
+footer{background:var(--k);color:#9d948e;font-size:14px;padding:20px max(5vw,16px);border-top:1px solid #2a2a2a}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(61,220,132,.7)}70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.3s}
+@media(prefers-reduced-motion:reduce){.rise,.status i{animation:none}.card,.btn{transition:none}html{scroll-behavior:auto}}
+@media(max-width:900px){.top,.feat,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav ul{display:none}.skills>div{grid-template-columns:minmax(0,1fr);gap:8px}.certs div{grid-template-columns:minmax(0,1fr)}.hero h1{font-size:clamp(56px,17vw,90px)}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top"><b>ZA</b>Zain Ul Abideen</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#journey">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div class="top">
+      <h1 class="rise"><span>Zain</span><span>Ul Abideen</span></h1>
+      <div class="intro">
+        <span class="status rise d1"><i></i>Open to junior Cloud & DevOps roles</span>
+        <p class="rise d2">AI and cloud engineering student in Islamabad. I take projects from dataset to deployment: training models, building the app around them, and running it on AWS with load balancers, private databases and automated deploys.</p>
+        <div class="btns rise d3">
+          <a class="btn solid" href="#work">See my work</a>
+          <a class="btn" href="https://github.com/dev-zainkhan" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/zain-ul-abideen-bb0966418" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="fig" id="pipe" role="img" aria-label="Pipeline from dataset to model, app, CI/CD, AWS cloud and users"><svg id="pipeSvg"></svg></div>
+    <div class="facts">
+      <div><b>3.79 / 4.00</b><span>CGPA, BS Artificial Intelligence, BIIT</span></div>
+      <div><b>Alibaba Cloud ACA</b><span>Certified Cloud Engineer, valid to Aug 2028</span></div>
+      <div><b>AWS, Azure, Alibaba</b><span>Clouds I have built on and certified in</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Selected work</h2>
+        <p>Cloud infrastructure, AI systems and full apps. Every project links to its code.</p>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band alt" id="journey">
+  <div class="wrap two">
+    <div>
+      <h2 style="margin-bottom:28px">Experience & education</h2>
+      <div class="tl">
+        <div>
+          <time>Jul 2026 to Sep 2026</time>
+          <h3>Summer Intern, DPL</h3>
+          <p>Software house, Islamabad, on-site</p>
+          <ul>
+            <li>Worked with the engineering team to build and apply AI models for software products.</li>
+            <li>Covered the model lifecycle: data preparation, training, testing and integration into applications.</li>
+          </ul>
+        </div>
+        <div>
+          <time>2023 to Jul 2027</time>
+          <h3>BS Artificial Intelligence</h3>
+          <p>Barani Institute of Information Technology (BIIT), Rawalpindi, affiliated with PMAS-Arid Agriculture University</p>
+          <ul>
+            <li>CGPA 3.79 / 4.00, now in 7th semester</li>
+            <li>Operating systems, computer architecture, advanced databases, machine learning, deep learning, computer vision</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2 style="margin-bottom:28px">Certifications</h2>
+      <div class="certs">
+        <div><b>Alibaba Cloud Certified Associate (ACA): Cloud Engineer</b><em>Official</em><span>Alibaba Cloud, valid until Aug 2028</span></div>
+        <div><b>AWS Cloud Technical Essentials</b><em>Apr 2026</em><span>Coursera</span></div>
+        <div><b>Build RAG Applications: Get Started</b><em>Jul 2026</em><span>IBM</span></div>
+        <div><b>Develop Generative AI Applications: Get Started</b><em>Jun 2026</em><span>IBM</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="skills">
+  <div class="wrap">
+    <div class="head"><h2>Skills</h2><p>Grouped by where I have used them in real projects.</p></div>
+    <div class="skills" id="skillRows"></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Hiring a junior cloud or DevOps engineer? Let's talk.</h2>
+    <p class="mail" id="mail">workwithzain02@gmail.com</p>
+    <div class="btns">
+      <button class="btn solid" id="copy" type="button">Copy email</button>
+      <a class="btn" href="mailto:workwithzain02@gmail.com">Send an email</a>
+      <a class="btn" href="https://www.linkedin.com/in/zain-ul-abideen-bb0966418" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/dev-zainkhan" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Zain Ul Abideen. Plain HTML, CSS and JavaScript, hosted on GitHub Pages.</div></footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const GH = 'https://github.com/dev-zainkhan/';
+const projects = [
+  {id:'snip', cat:'Cloud', date:'Jul 2026', title:'Snip: highly available URL shortener on AWS', text:'Paste a long link, get a short code. The point was the infrastructure behind it, built the way production systems are.', points:['Custom VPC with public and private subnets across two Availability Zones','Application Load Balancer in front of two EC2 instances; RDS SQL Server reachable only over private IPs','CloudFront at the edge through a VPC Origin, so the load balancer never gets a public IP','GitHub Actions deploys to both servers using AWS OIDC, with no stored AWS keys'], tags:['Node.js','Express','SQL Server','VPC','ALB','EC2','RDS','CloudFront','NAT Gateway','GitHub Actions'], repo:'URL-Shortner', feat:true},
+  {id:'veil', cat:'Cloud', date:'In progress', title:'Veil VPN', text:'A free WireGuard VPN for Android, paid for by rewarded ads, with its own control plane and edge servers.', points:['Control API for devices, regions, sessions, minutes and ad rewards','Edge servers on EC2 with a WireGuard agent, firewall and a TCP gateway on port 443','Admin console in React and Vite connected to the live API'], tags:['Node.js','Prisma','PostgreSQL','WireGuard','AWS EC2','Docker Compose','Caddy','React','Expo'], repo:'VPN'},
+  {id:'azure', cat:'Cloud', date:'Nov 2026', title:'Azure VM deployment with ARM templates', text:'Infrastructure as code on Azure: a Windows VM with its network, security group and public IP from one template.', points:['Parameterised ARM templates deployed with Azure PowerShell in Cloud Shell','What-If previews before every deployment','Fixed region and core-quota errors; resized VMs and expanded disks'], tags:['Microsoft Azure','ARM templates','PowerShell','Cloud Shell'], repo:'azure-tempelates'},
+  {id:'ask', cat:'AI', date:'2026', title:'Mergco Ask', text:'Ask questions about your own PDFs and Word files and get answers that cite the exact passage, file and page.', points:['Hybrid retrieval: BM25 keyword search fused with embeddings','Every claim is tagged; clicking a tag shows the passage the model was given','Answers by Claude or Gemini; runs locally with no database'], tags:['Python','RAG','Embeddings','BM25','Claude','Gemini'], repo:'Mergco-Ask'},
+  {id:'drive', cat:'AI', date:'Final year project', title:'Driving Assistant', text:'Four phones become a car’s front, left, right and back cameras. A laptop watches the road and warns the driver.', points:['Phones stream video to a laptop over Wi-Fi','YOLOv8n detects and tracks cars and people and estimates their distance','Next.js dashboard shows live video, boxes and warnings, and saves incidents'], tags:['Python','YOLOv8n','Computer vision','Next.js'], repo:'driving-assistant-fyp', feat:true},
+  {id:'shop', cat:'Apps', date:'Feb 2026 to Mar 2026', title:'ShopSphere', text:'A multi-role e-commerce marketplace where sellers list products and buyers shop and check out.', points:['Three layers: controllers, business logic and data access over raw ADO.NET','BCrypt password hashing, session auth and ACID order transactions','Product images stored on Amazon S3'], tags:['ASP.NET Core MVC','C#','SQL Server','Bootstrap','AWS S3'], repo:'EcommerceWeb'},
+  {id:'scan', cat:'Apps', date:'2026', title:'Scanova: PDF & image scanner', text:'An Android document scanner and PDF toolkit that keeps every file on the device.', points:['Scan documents with the camera and save them as PDFs','Merge, split, compress and password-protect PDFs'], tags:['React Native','Expo','TypeScript','AdMob'], repo:'dec-scanner-v2'},
+  {id:'cpu', cat:'Hardware', date:'2026', title:'A CPU from scratch in Verilog', text:'A small working processor, simulated in ModelSim, built from its own counter, decoder, timing unit and memory.', points:['4-bit program counter, 4-to-16 decoder and T0 to T15 timing signals','16 x 8-bit RAM with a preloaded program','Fetch, decode and execute for LOAD, NOT, BSA, STORE and BUN'], tags:['Verilog','ModelSim','Computer architecture'], repo:'verilog-cpu-design'}
+];
+const cats = ['All','Cloud','AI','Apps','Hardware'];
+let current = 'All';
+const diagrams = {snip:`<div class="arch" aria-label="Snip architecture">
+  <div class="row"><span class="node">Users</span><span class="arr">→</span><span class="node v">CloudFront</span><span class="arr">→</span><span class="node">Load balancer</span></div>
+  <div class="zone"><small>VPC, two Availability Zones</small>
+    <div class="row"><span class="node">EC2, zone A</span><span class="node">EC2, zone B</span><span class="arr">→</span><span class="node">RDS, private</span></div>
+    <small>NAT Gateway for outbound updates only</small></div>
+  <div class="row"><span class="node">git push</span><span class="arr">→</span><span class="node v">GitHub Actions</span><span class="arr">→</span><span class="node">OIDC role</span><span class="arr">→</span><span class="node">both EC2</span></div>
+</div>`,
+drive:`<div class="arch" aria-label="Driving Assistant data flow">
+  <div class="zone"><small>Four phones on the car, same Wi-Fi</small>
+    <div class="row"><span class="node">Front</span><span class="node">Left</span><span class="node">Right</span><span class="node">Back</span></div></div>
+  <div class="row"><span class="arr">↓</span><span class="node v">Laptop: YOLOv8n</span><span class="arr">→</span><span class="node">track</span><span class="arr">→</span><span class="node">distance</span></div>
+  <div class="row"><span class="arr">↓</span><span class="node">Next.js dashboard: live video, boxes, warnings</span></div>
+</div>`};
+const card = p => {
+  const body = `<div class="meta"><span class="cat">${esc(p.cat)}</span><span>${esc(p.date)}</span></div>
+    <h3>${esc(p.title)}</h3><p>${esc(p.text)}</p>
+    <ul>${p.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <div class="tags">${p.tags.map(t => `<span>${esc(t)}</span>`).join('')}</div>
+    <a class="code" href="${GH + esc(p.repo)}" target="_blank" rel="noopener">Code on GitHub →</a>`;
+  return p.feat ? `<article class="card feat"><div style="display:grid;gap:12px">${body}</div>${diagrams[p.id]}</article>` : `<article class="card">${body}</article>`;
+};
+const grid = document.getElementById('grid');
+const chips = document.getElementById('chips');
+const render = () => {
+  const list = projects.filter(p => current === 'All' || p.cat === current);
+  grid.innerHTML = list.length ? list.map(card).join('') : '<p class="empty">No projects in this group yet.</p>';
+  chips.innerHTML = cats.map(c => `<button type="button" id="f-${c.toLowerCase()}" aria-pressed="${c === current}">${c}</button>`).join('');
+};
+chips.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; current = b.textContent; render(); });
+render();
+
+const skills = [
+  ['Cloud', ['AWS EC2','VPC','Application Load Balancer','RDS','S3','IAM','CloudFront','ECS Fargate','Alibaba Cloud','Microsoft Azure','ARM templates']],
+  ['DevOps', ['GitHub Actions','CI/CD','AWS OIDC','Linux','PowerShell','Cloud Shell']],
+  ['AI', ['Python','YOLOv8','Computer vision','RAG','Embeddings','LLM fine-tuning','Machine learning']],
+  ['Building apps', ['Node.js','Express','ASP.NET Core MVC','C#','SQL Server','PostgreSQL','Next.js','React Native','Verilog']]
+];
+document.getElementById('skillRows').innerHTML = skills.map(([h, list]) => `<div><h3>${esc(h)}</h3><div class="tags" style="margin:0;padding:0">${list.map(s => `<span>${esc(s)}</span>`).join('')}</div></div>`).join('');
+
+const copyBtn = document.getElementById('copy');
+copyBtn.addEventListener('click', async () => {
+  const mail = document.getElementById('mail').textContent;
+  try { await navigator.clipboard.writeText(mail); copyBtn.textContent = 'Copied'; }
+  catch (err) { const r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = 'Selected, press Ctrl+C'; }
+  setTimeout(() => { copyBtn.textContent = 'Copy email'; }, 2200);
+});
+
+const icons = {
+  data:'<path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  model:'<circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M6.6 7.4l3.8 3.2M6.6 16.6l3.8-3.2M14 12h3"/>',
+  app:'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/>',
+  ci:'<path d="M20 12a8 8 0 0 1-14 5.3M4 12a8 8 0 0 1 14-5.3M18 3v4h-4M6 21v-4h4"/>',
+  cloud:'<path d="M7 18h10a4 4 0 0 0 .6-8A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z"/>',
+  users:'<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/>'
+};
+const stations = [
+  ['data','Dataset','images, video, docs'],
+  ['model','Model','YOLOv8, RAG'],
+  ['app','App','Node.js, .NET, Next.js'],
+  ['ci','CI/CD','GitHub Actions, OIDC'],
+  ['cloud','Cloud','VPC, ALB, EC2, RDS'],
+  ['users','Users','through CloudFront']
+];
+const svg = document.getElementById('pipeSvg');
+const box = document.getElementById('pipe');
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+let pts = [], segs = [], total = 0, tiles = [], dots = [], last = 0;
+const draw = () => {
+  const W = box.clientWidth;
+  const vertical = W < 720;
+  const H = vertical ? 520 : 150;
+  if (box.clientHeight !== H) box.style.height = H + 'px';
+  const n = stations.length, T = vertical ? 56 : 64;
+  pts = stations.map((s, i) => vertical
+    ? [T / 2 + 6, 40 + i * ((H - 80) / (n - 1))]
+    : [T / 2 + 8 + i * ((W - T - 16) / (n - 1)), 48]);
+  segs = []; total = 0;
+  for (let i = 1; i < n; i++) { const [x1, y1] = pts[i - 1], [x2, y2] = pts[i]; const L = Math.hypot(x2 - x1, y2 - y1); segs.push([x1, y1, x2, y2, total, L]); total += L; }
+  const route = `<path d="M${pts.map(p => p.join(' ')).join('L')}" stroke="#0d0d0d" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M${pts.map(p => p.join(' ')).join('L')}" stroke="#fff" stroke-width="1.5" stroke-dasharray="2 10" fill="none" opacity=".9"/>`;
+  const nodes = stations.map(([k, t, s], i) => {
+    const [x, y] = pts[i];
+    const lx = vertical ? x + T / 2 + 16 : x, ly = vertical ? y - 2 : y + T / 2 + 26, anchor = vertical ? 'start' : 'middle';
+    return `<g class="tile" id="t${i}"><rect x="${x - T / 2}" y="${y - T / 2}" width="${T}" height="${T}" rx="16"/><g transform="translate(${x - 14} ${y - 14}) scale(1.17)">${icons[k]}</g></g>
+      <text x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(t)}</text><text class="s" x="${lx}" y="${ly + 19}" text-anchor="${anchor}">${esc(s)}</text>`;
+  }).join('');
+  const packets = [0, 1, 2, 3].map((o, i) => `<circle class="pk" id="p${i}" r="7" fill="#fff" stroke="#0d0d0d" stroke-width="2.5" cx="-20" cy="-20"/>`).join('');
+  svg.innerHTML = route + nodes + packets;
+  tiles = stations.map((s, i) => document.getElementById('t' + i));
+  dots = [0, 1, 2, 3].map(i => document.getElementById('p' + i));
+  place(still.matches ? .1 : last);
+};
+const at = d => { for (const [x1, y1, x2, y2, s, L] of segs) if (d <= s + L) { const k = (d - s) / L; return [x1 + (x2 - x1) * k, y1 + (y2 - y1) * k]; } return pts[pts.length - 1]; };
+const place = t => {
+  if (!total) return;
+  const lit = new Set();
+  dots.forEach((c, i) => {
+    const d = ((t + i / dots.length) % 1) * total;
+    const [x, y] = at(d);
+    c.setAttribute('cx', x.toFixed(1)); c.setAttribute('cy', y.toFixed(1));
+    pts.forEach((p, j) => { if (Math.hypot(p[0] - x, p[1] - y) < 34) lit.add(j); });
+  });
+  tiles.forEach((g, j) => g && g.classList.toggle('on', lit.has(j)));
+};
+const ro = new ResizeObserver(() => draw());
+ro.observe(box);
+let t0 = null;
+const tick = now => {
+  if (t0 === null) t0 = now;
+  last = ((now - t0) / 9000) % 1;
+  if (!still.matches) place(last);
+  requestAnimationFrame(tick);
+};
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
