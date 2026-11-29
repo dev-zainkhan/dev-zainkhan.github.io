@@ -70,7 +70,7 @@ nav ul a:hover,nav ul a:focus-visible{background:var(--k);color:var(--v);outline
 .chips button{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px "Instrument Sans",sans-serif;cursor:pointer}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chips button:focus-visible{outline:3px solid var(--v);outline-offset:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
 .card{display:flex;flex-direction:column;gap:12px;padding:22px;border:1.5px solid var(--line);border-radius:18px;background:var(--card);transition:transform .25s,border-color .25s}
 .card:hover{transform:translateY(-4px);border-color:var(--v)}
 .card .meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute)}
@@ -251,7 +251,7 @@ const diagrams = {snip:`<div class="arch" aria-label="Snip architecture">
   <div class="zone"><small>VPC, two Availability Zones</small>
     <div class="row"><span class="node">EC2, zone A</span><span class="node">EC2, zone B</span><span class="arr">→</span><span class="node">RDS, private</span></div>
     <small>NAT Gateway for outbound updates only</small></div>
-  <div class="row"><span class="node">git push</span><span class="arr">→</span><span class="node v">GitHub Actions</span><span class="arr">→</span><span class="node">OIDC role</span><span class="arr">→</span><span class="node">both EC2</span></div>
+  <div class="row"><span class="node">git push</span><span class="arr">→</span><span class="node v">GitHub Actions</span><span class="arr">→</span><span class="node">OIDC role</span><span class="arr">→</span><span class="node">EC2 x2</span></div>
 </div>`,
 drive:`<div class="arch" aria-label="Driving Assistant data flow">
   <div class="zone"><small>Four phones on the car, same Wi-Fi</small>
